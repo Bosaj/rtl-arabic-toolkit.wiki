@@ -1,26 +1,10 @@
-# Welcome to the RTL Arabic Web Layout Toolkit & Audit CLI Wiki
+# RTL Arabic Toolkit
 
-Welcome to the official documentation for **RTL Arabic Web Layout Toolkit & Audit CLI** (`@Bosaj/rtl-arabic-toolkit`).
+Finds and fixes right-to-left layout bugs: an audit CLI, a codemod to logical properties, a runtime check that compares a page with its mirror image, and React and CSS helpers.
 
-## Project Overview
+**Code and usage:** [README](https://github.com/Bosaj/rtl-arabic-toolkit#readme)
 
-Comprehensive developer toolkit and automated audit CLI to detect, prevent, and fix Right-to-Left (Arabic) layout and BiDi bugs in modern web apps.
-
----
-
-## Documentation Navigation
-
-* **[Architecture & System Design](1-Architecture)** — High-level architecture, module decomposition, and data flow.
-* **[Roadmap & Milestones](2-Roadmap)** — Version progression, future features, and release schedules.
-* **[Developer Setup & Contribution](Developer-Setup)** — Local environment setup, test execution, and CI/CD workflows.
-
----
-
-## Key Principles & Quality Standards
-
-1. **Deterministic Quality:** 100% automated test coverage for core business logic and critical paths.
-2. **Security & Privacy First:** Zero unencrypted credentials, explicit consent gates, and secure communication channels.
-3. **Open Collaboration:** Adherence to Conventional Commits and semantic versioning.
-
----
-*Maintained with excellence by [@Bosaj](https://github.com/Bosaj).*
+## Pages
+- [[1-Architecture]]: how each part works
+- [[2-Roadmap]]: what is done
+- [[Developer-Setup]]: running it locally
